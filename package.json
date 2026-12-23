@@ -53,8 +53,8 @@
     "infra:floci:gcp": "bash infra/floci/testar.sh gcp"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
-    "@redocly/cli": "^2.91.0",
+    "@playwright/test": "^1.66.1",
+    "@redocly/cli": "^2.97.0",
     "@tsconfig/node24": "^24.0.6",
     "@types/node": "^24.19.5",
     "@types/pg": "^8.23.1",
@@ -62,16 +62,16 @@
     "dotenv": "^17.4.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-oxlint": "~1.97.0",
+    "eslint-plugin-oxlint": "~1.98.0",
     "eslint-plugin-vue": "~10.13.0",
     "jiti": "^2.6.1",
     "npm-run-all2": "^8.0.4",
-    "oxlint": "~1.97.0",
+    "oxlint": "~1.98.0",
     "pg": "^8.23.1",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "~6.0.0",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
